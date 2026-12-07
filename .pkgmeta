@@ -1,0 +1,11 @@
+package-as: Atlas_Midnight
+
+manual-changelog:
+    filename: Docs/ChangeLog.md
+    markup-type: markdown
+    
+enable-nolib-creation: no
+
+ignore:
+    - Images/PSD
+    - Docs/CurseForge-Project.md
