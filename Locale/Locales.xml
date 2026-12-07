@@ -1,0 +1,13 @@
+<Ui xmlns="http://www.blizzard.com/wow/ui/"   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"   xsi:schemaLocation="http://www.blizzard.com/wow/ui/">
+	<Script file="Atlas_Midnight-enUS.lua"/>
+	<Script file="Atlas_Midnight-ruRU.lua"/>
+	<Script file="Atlas_Midnight-deDE.lua"/>
+	<Script file="Atlas_Midnight-frFR.lua"/>
+	<Script file="Atlas_Midnight-zhCN.lua"/>
+	<Script file="Atlas_Midnight-esES.lua"/>
+	<Script file="Atlas_Midnight-esMX.lua"/>
+	<Script file="Atlas_Midnight-zhTW.lua"/>
+	<Script file="Atlas_Midnight-ptBR.lua"/>
+	<Script file="Atlas_Midnight-itIT.lua"/>
+	<Script file="Atlas_Midnight-koKR.lua"/>
+</Ui>

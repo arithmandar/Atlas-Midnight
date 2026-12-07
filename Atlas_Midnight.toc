@@ -1,0 +1,47 @@
+﻿## Interface: 120107
+## Title: Atlas Midnight
+## Notes: Midnight instance maps for Atlas
+## Title-deDE: Atlas Midnight
+## Notes-deDE: Instanzkarten für Midnight in Atlas
+## Title-esES: Atlas Midnight
+## Notes-esES: Mapas de instancias de Midnight para Atlas
+## Title-esMX: Atlas Midnight
+## Notes-esMX: Mapas de instancias de Midnight para Atlas
+## Title-frFR: Atlas Midnight
+## Notes-frFR: Cartes des instances de Midnight pour Atlas
+## Title-itIT: Atlas Midnight
+## Notes-itIT: Mappe delle istanze di Midnight per Atlas
+## Title-koKR: Atlas 한밤
+## Notes-koKR: Atlas용 한밤 던전 지도
+## Title-ptBR: Atlas Midnight
+## Notes-ptBR: Mapas das masmorras de Midnight para o Atlas
+## Title-ruRU: Atlas Midnight
+## Notes-ruRU: Карты подземелий Midnight для Atlas
+## Title-zhCN: Atlas 至暗之夜
+## Notes-zhCN: 为 Atlas 提供《至暗之夜》的副本地图
+## Title-zhTW: Atlas 至暗之夜
+## Notes-zhTW: 為 Atlas 提供《至暗之夜》的副本地圖
+## Author: arith, nanderson11
+## Version: @project-version@
+## IconTexture: Interface\WorldMap\WorldMap-Icon
+## RequiredDeps: Atlas
+## Category: Map
+## Category-deDE: Karte
+## Category-esES: Mapa
+## Category-esMX: Mapa
+## Category-frFR: Carte
+## Category-itIT: Mappa
+## Category-koKR: 지도
+## Category-ptBR: Mapa
+## Category-ruRU: Карта
+## Category-zhCN: 地图
+## Category-zhTW: 地圖
+## X-Category: Map & Minimap
+## X-Date: @project-date-iso@
+## X-License: GPLv2
+## X-Website: https://www.curseforge.com/wow/addons/atlas-midnight
+## X-Curse-Project-ID: 1857587
+
+Locale\Locales.xml
+Core\Core.lua
+Core\Data.lua
