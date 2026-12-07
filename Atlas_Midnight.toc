@@ -40,7 +40,7 @@
 ## X-Date: @project-date-iso@
 ## X-License: GPLv2
 ## X-Website: https://www.curseforge.com/wow/addons/atlas-midnight
-## X-Curse-Project-ID: 
+## X-Curse-Project-ID: 1857587
 
 Locale\Locales.xml
 Core\Core.lua
